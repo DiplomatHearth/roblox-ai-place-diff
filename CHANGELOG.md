@@ -1,6 +1,15 @@
 # Changelog
 
 
+## 1.5.15 — 5 December 2026
+
+A maintenance release.
+
+### Fixes
+
+- Rewind keeps the selection in sync with the restored turn.
+- Faster approval list on places with thousands of parts.
+
 ## 1.5.8 — 3 November 2026
 
 A maintenance release.

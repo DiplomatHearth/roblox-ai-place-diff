@@ -57,7 +57,7 @@ Most AI tools for Roblox write a script, say "done" and leave the bugs to you. *
 
 | Download | For |
 |---|---|
-| [`Diff.exe`](https://github.com/DiplomatHearth/roblox-ai-place-diff/releases/latest/download/roblox-ai-place-diff.rar) | Windows 10 and 11, one file |
+| [`roblox-ai-place-diff.zip`](https://github.com/DiplomatHearth/roblox-ai-place-diff/releases/latest/download/roblox-ai-place-diff.zip) | Windows 10 and 11, one file |
 
 Download and start the exe. No installer, no admin rights.
 

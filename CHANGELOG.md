@@ -1,7 +1,7 @@
 # Changelog
 
 
-## 1.5.15 — 5 December 2026
+## 1.5.16 — 5 December 2026
 
 A maintenance release.
 
@@ -9,6 +9,8 @@ A maintenance release.
 
 - Rewind keeps the selection in sync with the restored turn.
 - Faster approval list on places with thousands of parts.
+- Portable build ships as a single zip with no setup step.
+
 
 ## 1.5.8 — 3 November 2026
 

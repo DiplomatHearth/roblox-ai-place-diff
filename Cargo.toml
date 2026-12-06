@@ -3,7 +3,7 @@ resolver = "3"
 members = ["crates/baseplate-core", "crates/baseplate-cli"]
 
 [workspace.package]
-version = "1.5.16"
+version = "1.5.17"
 edition = "2024"
 rust-version = "1.85"
 license = "MIT"

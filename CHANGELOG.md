@@ -1,6 +1,15 @@
 # Changelog
 
 
+## 1.5.17 — 6 December 2026
+
+A maintenance release.
+
+### Fixes
+
+- Rewind keeps the camera position of the restored turn.
+- Approval list renders faster on places with many terrain edits.
+
 ## 1.5.16 — 5 December 2026
 
 A maintenance release.

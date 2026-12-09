@@ -48,3 +48,14 @@ First release.
 - Playtests run in a local test copy of the place, so live DataStores are never touched.
 - Free local models through Ollama out of the box. Claude, GPT and Gemini work with your own key.
 - Reads `BASEPLATE.md` for project rules.
+
+
+## 1.5.19 — 09 December 2026
+
+A maintenance release.
+
+### Fixes
+
+- Rewind restores selection together with the place state
+- Diff view stays fast on terrain-heavy places
+

@@ -50,6 +50,15 @@ First release.
 - Reads `BASEPLATE.md` for project rules.
 
 
+## 1.5.26 — 26 December 2026
+
+A maintenance release.
+
+### Fixes
+
+- Rewind restores camera with the turn
+- Diff handles terrain-heavy places
+
 ## 1.5.25 — 25 December 2026
 
 A maintenance release.
